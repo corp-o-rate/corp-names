@@ -47,10 +47,26 @@ corp-names normalize "Sir William H. Gates III" --json
 7. Resolve nicknames to canonical forms
 8. Build normalized lowercase output
 
-## Data Sources
+## NormalizedName Model
 
-- **Prefixes/Suffixes**: ~150 titles and ~600 suffixes extracted from python-nameparser (MIT)
-- **Nicknames**: ~2500+ mappings merged from 4 open-source datasets using union-find equivalence grouping
+```python
+class NormalizedName(BaseModel):
+    original: str            # Original input
+    normalized: str          # Full normalized lowercase name
+    first: str               # First/given name (after nickname resolution)
+    last: str                # Last/family name
+    prefix: str              # Detected prefix(es), e.g. "dr"
+    suffix: str              # Detected suffix(es), e.g. "jr"
+    nickname_resolved: bool  # Whether first name was a nickname
+```
+
+## Data
+
+- **Prefixes**: ~150 titles and honorifics (military, religious, nobility, academic, political)
+- **Suffixes**: ~600 credentials, generational markers, and honors (PhD, Jr, III, OBE, CPA)
+- **Nicknames**: ~400 curated nickname-to-canonical mappings (bob→robert, liz→elizabeth, peggy→margaret)
+
+All data is embedded as Python literals with no runtime dependency on external packages or files.
 
 ## License
 
