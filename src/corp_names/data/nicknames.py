@@ -17,6 +17,7 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "al": "albert",
     "bert": "albert",
     "bertie": "albert",
+    "burt": "albert",
     # Alexandra
     "lexi": "alexandra",
     # Alexander
@@ -53,6 +54,11 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "ant": "anthony",
     # Archibald
     "archie": "archibald",
+    "arch": "archibald",
+    # Arnold
+    "arnie": "arnold",
+    # Ashley
+    "ash": "ashley",
     # Arthur
     "art": "arthur",
     "artie": "arthur",
@@ -105,6 +111,9 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "char": "charlotte",
     # Chester
     "chet": "chester",
+    "ches": "chester",
+    # Clement
+    "clem": "clement",
     # Christina
     "tina": "christina",
     # Christine
@@ -121,6 +130,8 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "clint": "clinton",
     # Constance
     "connie": "constance",
+    # Constantine
+    "constant": "constantine",
     # Cornelius
     "corny": "cornelius",
     # Cynthia
@@ -155,8 +166,11 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "dolly": "dorothy",
     # Douglas
     "doug": "douglas",
+    # Ebenezer
+    "ebby": "ebenezer",
+    # Edith
+    "edie": "edith",
     # Edward
-    "ed": "edward",
     "eddie": "edward",
     "eddy": "edward",
     "ned": "edward",
@@ -193,6 +207,8 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     # Evangeline
     "eva": "evangeline",
     "evie": "evangeline",
+    # Ephraim
+    "eph": "ephraim",
     # Ezekiel
     "zeke": "ezekiel",
     # Florence
@@ -203,6 +219,8 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     # Francis
     "frank": "francis",
     "frankie": "francis",
+    # Ferdinand
+    "ferd": "ferdinand",
     # Frederick
     "fred": "frederick",
     "freddy": "frederick",
@@ -218,6 +236,11 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     # Gerald
     "jerry": "gerald",
     "gerry": "gerald",
+    # Gertrude
+    "gerty": "gertrude",
+    "trudy": "gertrude",
+    # Gideon
+    "gid": "gideon",
     # Gilbert
     "gil": "gilbert",
     # Gregory
@@ -238,6 +261,7 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     # Henry
     "hank": "henry",
     "harry": "henry",
+    "hans": "henry",
     # Herbert
     "herb": "herbert",
     "herbie": "herbert",
@@ -277,6 +301,8 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "jen": "jennifer",
     "jenny": "jennifer",
     "jenn": "jennifer",
+    # Jedediah
+    "jed": "jedediah",
     # Jeremiah
     "jeremy": "jeremiah",
     # Jessica
@@ -324,10 +350,14 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     # Lawrence
     "larry": "lawrence",
     "lars": "lawrence",
+    # Lemuel
+    "lem": "lemuel",
     # Leonard
     "leo": "leonard",
     "lenny": "leonard",
     "len": "leonard",
+    # Leslie / Lester
+    "les": "lester",
     # Lillian
     "lil": "lillian",
     "lily": "lillian",
@@ -386,8 +416,10 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "mickey": "michael",
     # Mildred
     "millie": "mildred",
-    # Miriam
+    # Miriam / Mary
     "mimi": "miriam",
+    "molly": "mary",
+    "polly": "mary",
     # Mitchell
     "mitch": "mitchell",
     # Montgomery
@@ -411,6 +443,9 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "nikki": "nicole",
     # Norman
     "norm": "norman",
+    # Obadiah
+    "obe": "obadiah",
+    "obie": "obadiah",
     # Oliver
     "ollie": "oliver",
     # Olivia
@@ -441,6 +476,8 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "prissy": "priscilla",
     # Rachel
     "rae": "rachel",
+    # Ralph
+    "ralf": "ralph",
     # Randolph
     "randy": "randolph",
     # Raphael
@@ -468,6 +505,8 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     # Roderick
     "rod": "roderick",
     "roddy": "roderick",
+    # Rudolph
+    "rudy": "rudolph",
     # Roger
     "rog": "roger",
     # Roland
@@ -493,6 +532,7 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "sal": "salvador",
     # Sebastian
     "seb": "sebastian",
+    "bastian": "sebastian",
     # Sharon
     "shari": "sharon",
     # Sidney
@@ -529,6 +569,8 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "terri": "teresa",
     # Terrence
     "terry": "terrence",
+    # Thaddeus
+    "thad": "thaddeus",
     # Theodore
     "ted": "theodore",
     "teddy": "theodore",
@@ -541,10 +583,13 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "timmy": "timothy",
     # Tobias
     "toby": "tobias",
+    "tobe": "tobias",
     # Valerie
     "val": "valerie",
     # Vanessa
     "nessa": "vanessa",
+    # Vernon
+    "vern": "vernon",
     # Veronica
     "vero": "veronica",
     # Victoria
@@ -564,12 +609,15 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "wally": "wallace",
     # Walter
     "walt": "walter",
+    # Washington
+    "wash": "washington",
     # Wesley
     "wes": "wesley",
     # Wilbur
     "wil": "wilbur",
     # Wilhelmina
     "minnie": "wilhelmina",
+    "minny": "wilhelmina",
     # William
     "bill": "william",
     "billy": "william",
@@ -581,8 +629,13 @@ NICKNAME_TO_CANONICAL: dict[str, str] = {
     "winnie": "winifred",
     # Woodrow
     "woody": "woodrow",
-    # Zachary
+    # Zachary / Zachariah
     "zach": "zachary",
     "zack": "zachary",
     "zak": "zachary",
+    "zac": "zachary",
+    # Zebadiah
+    "zeb": "zebadiah",
+    # Zedekiah
+    "zed": "zedekiah",
 }
