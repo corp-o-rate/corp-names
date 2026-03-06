@@ -6,10 +6,11 @@ from corp_names.data.nicknames import (
     is_known_name,
 )
 from corp_names.models import NormalizedName
-from corp_names.normalizer import normalize_name
+from corp_names.normalizer import NormalizationLevel, normalize_name
 
 __all__ = [
     "normalize_name",
+    "NormalizationLevel",
     "NormalizedName",
     "is_known_name",
     "get_name_category",

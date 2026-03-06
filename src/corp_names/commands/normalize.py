@@ -8,9 +8,15 @@ from corp_names.normalizer import normalize_name
 @click.command()
 @click.argument("name")
 @click.option("--json", "as_json", is_flag=True, help="Output as JSON")
-def normalize(name: str, as_json: bool) -> None:
+@click.option(
+    "--level",
+    type=click.Choice(["common", "international", "all"]),
+    default="all",
+    help="Nickname resolution level (default: all)",
+)
+def normalize(name: str, as_json: bool, level: str) -> None:
     """Normalize a person name."""
-    result = normalize_name(name)
+    result = normalize_name(name, level=level)
 
     if as_json:
         click.echo(result.model_dump_json(indent=2))

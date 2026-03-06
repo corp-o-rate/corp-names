@@ -2,20 +2,35 @@
 
 import logging
 import re
+from typing import Literal
 
 from unidecode import unidecode
 
-from corp_names.data.nicknames import NICKNAME_TO_CANONICAL
+from corp_names.data.nicknames import NICKNAME_TO_CANONICAL, NICKNAME_TO_CANONICAL_BY_LEVEL
 from corp_names.data.prefixes import PREFIXES
 from corp_names.data.suffixes import SUFFIXES
 from corp_names.models import NormalizedName
 
 log = logging.getLogger(__name__)
 
+NormalizationLevel = Literal["common", "international", "all"]
 
-def normalize_name(name: str) -> NormalizedName:
-    """Normalize a person name: strip titles, suffixes, middle initials, resolve nicknames."""
+
+def normalize_name(
+    name: str,
+    level: NormalizationLevel = "all",
+) -> NormalizedName:
+    """Normalize a person name: strip titles, suffixes, middle initials, resolve nicknames.
+
+    Args:
+        name: The name to normalize.
+        level: How aggressively to resolve nicknames.
+            - "common": only English nicknames (bob→robert, bill→william)
+            - "international": common + cross-language variants (giuseppe→joseph, guillaume→william)
+            - "all": common + international + archaic (elsa→elizabeth, fanny→frances)
+    """
     original = name
+    nicknames = NICKNAME_TO_CANONICAL_BY_LEVEL[level]
 
     # Unicode normalize
     name = unidecode(name)
@@ -61,7 +76,7 @@ def normalize_name(name: str) -> NormalizedName:
 
     # Resolve nicknames
     nickname_resolved = False
-    canonical_first = NICKNAME_TO_CANONICAL.get(first)
+    canonical_first = nicknames.get(first)
     if canonical_first:
         first = canonical_first
         nickname_resolved = True

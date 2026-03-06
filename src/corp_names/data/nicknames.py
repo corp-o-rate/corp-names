@@ -17,13 +17,25 @@ _names_data: dict[str, dict] = json.loads(
     (_data_dir / "nicknames.json").read_text(encoding="utf-8")
 )
 
-# Simple nickname → canonical lookup (used by normalizer)
-# Only includes entries that have a mapping (canonical is not None)
-NICKNAME_TO_CANONICAL: dict[str, str] = {
-    nick: entry["canonical"]
-    for nick, entry in _names_data.items()
-    if entry["canonical"] is not None
+# Nickname → canonical lookups by normalization level
+# Each level includes all categories from lower levels
+_LEVEL_CATEGORIES: dict[str, set[str]] = {
+    "common": {"common"},
+    "international": {"common", "international"},
+    "all": {"common", "international", "archaic"},
 }
+
+NICKNAME_TO_CANONICAL_BY_LEVEL: dict[str, dict[str, str]] = {
+    level: {
+        nick: entry["canonical"]
+        for nick, entry in _names_data.items()
+        if entry["canonical"] is not None and entry["category"] in cats
+    }
+    for level, cats in _LEVEL_CATEGORIES.items()
+}
+
+# Default: all nickname mappings (used by normalizer when no level specified)
+NICKNAME_TO_CANONICAL: dict[str, str] = NICKNAME_TO_CANONICAL_BY_LEVEL["all"]
 
 # Set of all known canonical names (targets of nickname mappings + standalone canonicals)
 CANONICAL_NAMES: set[str] = (
