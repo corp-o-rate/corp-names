@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "corp-names"
-version = "0.1.0"
+version = "0.2.0"
 description = "Person name normalization: strip titles, suffixes, resolve nicknames to canonical forms"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
-authors = [{ name = "Neil Sheridan" }]
+authors = [{ name = "Neil Ellis" }]
 classifiers = [
     "Development Status :: 4 - Beta",
     "License :: OSI Approved :: MIT License",

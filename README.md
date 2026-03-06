@@ -1,6 +1,6 @@
 # corp-names
 
-Person name normalization library. Strips titles, suffixes, middle initials, and resolves nicknames to canonical forms.
+Person name normalization library. Strips titles, suffixes, middle initials, and resolves nicknames to canonical forms. Includes 15,000+ name entries covering English nicknames, international variants, and CJK/Arabic/Japanese/Korean names.
 
 ## Installation
 
@@ -19,6 +19,28 @@ print(result.first)       # "robert"
 print(result.last)        # "smith"
 print(result.prefix)      # "dr"
 print(result.suffix)      # "jr"
+```
+
+### International name resolution
+
+```python
+normalize_name("Guillaume de la Fontaine").normalized  # "william de la fontaine"
+normalize_name("Prof. Klaus Müller").normalized         # "nicholas muller"
+normalize_name("Giuseppe Rossi").normalized             # "joseph rossi"
+```
+
+### Name lookup API
+
+```python
+from corp_names import is_known_name, get_name_category
+
+is_known_name("bob")          # True (nickname)
+is_known_name("robert")       # True (canonical)
+is_known_name("hiroshi")      # True (japanese)
+
+get_name_category("bob")      # "common"
+get_name_category("guillaume") # "international"
+get_name_category("hiroshi")  # "japanese"
 ```
 
 ## CLI
@@ -62,11 +84,21 @@ class NormalizedName(BaseModel):
 
 ## Data
 
+All name data is stored in `nicknames.json` with categorized entries:
+
+- **Nickname mappings** (~1,350): resolve informal/international names to canonical forms
+  - `common`: English nicknames (bob→robert, liz→elizabeth)
+  - `international`: cross-language variants (guillaume→william, giuseppe→joseph)
+  - `archaic`: historical nicknames (elsa→elizabeth, fanny→frances)
+- **Standalone canonical names** (~13,800): known first names with no mapping needed
+  - `canonical`: Western names (mark, laura, emma, scott)
+  - `cjk`: Chinese names (li, wang, zhang)
+  - `japanese`: Japanese names (hiroshi, takashi, akira)
+  - `korean`: Korean names (kim, park, choi)
+  - `arabic`: Arabic/Islamic names (ali, omar, mustafa)
+  - `french_compound`: French compound names (jean-pierre, marie-claire)
 - **Prefixes**: ~150 titles and honorifics (military, religious, nobility, academic, political)
 - **Suffixes**: ~600 credentials, generational markers, and honors (PhD, Jr, III, OBE, CPA)
-- **Nicknames**: ~400 curated nickname-to-canonical mappings (bob→robert, liz→elizabeth, peggy→margaret)
-
-All data is embedded as Python literals with no runtime dependency on external packages or files.
 
 ## License
 
