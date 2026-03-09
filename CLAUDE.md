@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-`corp-names` is a Python library for person name normalization. It strips titles/honorifics, suffixes/credentials, middle initials, and resolves nicknames to canonical forms. Contains 15,000+ name entries covering English, international, CJK, Arabic, Japanese, and Korean names.
+`corp-names` is a Python library for person and company name normalization. It strips titles/honorifics, suffixes/credentials, middle initials, and resolves nicknames to canonical forms. Contains 15,000+ person name entries and 1,000+ company legal suffixes across 200+ jurisdictions.
 
 ## Commands
 
@@ -15,14 +15,18 @@ uv publish               # Publish to PyPI
 
 ## Architecture
 
-- `src/corp_names/normalizer.py` — Core normalization pipeline
-- `src/corp_names/models.py` — NormalizedName Pydantic model
+- `src/corp_names/normalizer.py` — Person name normalization pipeline
+- `src/corp_names/company_normalizer.py` — Company name normalization pipeline
+- `src/corp_names/models.py` — NormalizedName and NormalizedCompany Pydantic models
 - `src/corp_names/data/nicknames.json` — 15,000+ name entries (nicknames + standalone canonicals) with category metadata
 - `src/corp_names/data/nicknames.py` — Loads nicknames.json, exposes NICKNAME_TO_CANONICAL, CANONICAL_NAMES, ALL_KNOWN_NAMES
+- `src/corp_names/data/company_suffixes.json` — 1,000+ company legal suffixes with type and jurisdiction metadata
+- `src/corp_names/data/company_suffixes.py` — Loads company_suffixes.json, exposes COMPANY_SUFFIXES, COMPANY_SUFFIX_SET
 - `src/corp_names/data/prefixes.py` — ~150 title/honorific strings
 - `src/corp_names/data/suffixes.py` — ~600 credential/generational strings
-- `src/corp_names/commands/` — Click CLI
+- `src/corp_names/commands/` — Click CLI (normalize, normalize-company)
 - `src/corp_names/scripts/build_nicknames.py` — Reference script for downloading/merging public nickname datasets
+- `src/corp_names/scripts/build_company_suffixes.py` — Reference script for extracting company suffixes from cleanco + GLEIF ELF
 
 ## Key Design Decisions
 

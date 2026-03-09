@@ -18,7 +18,7 @@ NormalizationLevel = Literal["common", "international", "all"]
 
 def normalize_name(
     name: str,
-    level: NormalizationLevel = "all",
+    level: NormalizationLevel = "common",
 ) -> NormalizedName:
     """Normalize a person name: strip titles, suffixes, middle initials, resolve nicknames.
 

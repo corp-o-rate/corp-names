@@ -1,6 +1,6 @@
 # corp-names
 
-Person name normalization library. Strips titles, suffixes, middle initials, and resolves nicknames to canonical forms. Includes 15,000+ name entries covering English nicknames, international variants, and CJK/Arabic/Japanese/Korean names.
+Name normalization library for people and companies. Strips titles, suffixes, middle initials, and resolves nicknames to canonical forms. Includes 15,000+ person name entries and 1,000+ company legal suffixes across 200+ jurisdictions.
 
 ## Installation
 
@@ -21,12 +21,21 @@ print(result.prefix)      # "dr"
 print(result.suffix)      # "jr"
 ```
 
-### International name resolution
+### Normalization levels
+
+Control how aggressively nicknames are resolved with the `level` parameter:
 
 ```python
-normalize_name("Guillaume de la Fontaine").normalized  # "william de la fontaine"
-normalize_name("Prof. Klaus Müller").normalized         # "nicholas muller"
-normalize_name("Giuseppe Rossi").normalized             # "joseph rossi"
+# "common" (default) — only English nicknames (bob→robert, bill→william)
+normalize_name("Bob Smith").first                        # "robert"
+normalize_name("Guillaume Dupont").first                 # "guillaume" (unchanged)
+
+# "international" — common + cross-language variants (guillaume→william, giuseppe→joseph)
+normalize_name("Guillaume Dupont", level="international").first  # "william"
+normalize_name("Elsa Schmidt", level="international").first      # "elsa" (unchanged)
+
+# "all" — common + international + archaic (elsa→elizabeth, fanny→frances)
+normalize_name("Elsa Schmidt", level="all").first  # "elizabeth"
 ```
 
 ### Name lookup API
@@ -43,8 +52,28 @@ get_name_category("guillaume") # "international"
 get_name_category("hiroshi")  # "japanese"
 ```
 
+## Company Name Normalization
+
+```python
+from corp_names import normalize_company
+
+result = normalize_company("Apple Inc.")
+print(result.normalized)   # "apple"
+print(result.suffix)       # "inc"
+print(result.entity_type)  # "Corporation"
+
+normalize_company("Siemens AG").normalized                  # "siemens"
+normalize_company("Samsung Electronics Co., Ltd.").normalized  # "samsung electronics"
+normalize_company("Société Générale SA").normalized         # "societe generale"
+normalize_company("The Walt Disney Company").normalized     # "walt disney"
+normalize_company("Johnson & Johnson").normalized           # "johnson and johnson"
+normalize_company("Unilever N.V.").normalized               # "unilever"
+normalize_company("Bayerische Motoren Werke GmbH").normalized  # "bayerische motoren werke"
+```
+
 ## CLI
 
+### Person names
 ```bash
 corp-names normalize "Dr. Bob Smith Jr."
 # Original:   Dr. Bob Smith Jr.
@@ -56,6 +85,20 @@ corp-names normalize "Dr. Bob Smith Jr."
 # Nickname:   resolved to canonical form
 
 corp-names normalize "Sir William H. Gates III" --json
+
+corp-names normalize "Guillaume Dupont" --level common        # unchanged
+corp-names normalize "Guillaume Dupont" --level international # resolves to william
+```
+
+### Company names
+```bash
+corp-names normalize-company "Apple Inc."
+# Original:   Apple Inc.
+# Normalized: apple
+# Suffix:     inc
+# Type:       Corporation
+
+corp-names normalize-company "Samsung Electronics Co., Ltd." --json
 ```
 
 ## Normalization Pipeline
@@ -82,8 +125,23 @@ class NormalizedName(BaseModel):
     nickname_resolved: bool  # Whether first name was a nickname
 ```
 
+## NormalizedCompany Model
+
+```python
+class NormalizedCompany(BaseModel):
+    original: str            # Original input
+    normalized: str          # Cleaned lowercase name without suffixes
+    suffix: str              # Detected suffix, e.g. "inc"
+    entity_type: str         # Deduced type, e.g. "Corporation"
+    the_prefix_stripped: bool # Whether leading "The" was removed
+```
+
 ## Data
 
+### Company suffixes
+1,000+ legal suffixes across 200+ jurisdictions, merged from [cleanco](https://github.com/psolin/cleanco) (MIT) and [GLEIF ELF Code List](https://www.gleif.org/en/about-lei/code-lists/iso-20275-entity-legal-forms-code-list) (ISO 20275). Entity types include Corporation, Limited, LLC, Partnership, Sole Proprietorship, Non-Profit, and more.
+
+### Person names
 All name data is stored in `nicknames.json` with categorized entries:
 
 - **Nickname mappings** (~1,350): resolve informal/international names to canonical forms

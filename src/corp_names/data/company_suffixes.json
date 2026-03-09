@@ -1,0 +1,6834 @@
+{
+  "& co": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "& company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "(guarantee) ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Pakistan"
+    ]
+  },
+  "(ju)": {
+    "type": "",
+    "jurisdictions": [
+      "Korea, the Republic of"
+    ]
+  },
+  "(spv) ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Virgin Islands, British"
+    ]
+  },
+  "(spv) spc": {
+    "type": "",
+    "jurisdictions": [
+      "Virgin Islands, British"
+    ]
+  },
+  "(yu)": {
+    "type": "",
+    "jurisdictions": [
+      "Korea, the Republic of"
+    ]
+  },
+  "(유)": {
+    "type": "",
+    "jurisdictions": [
+      "Korea, the Republic of"
+    ]
+  },
+  ", limited liability co": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "3ao": {
+    "type": "",
+    "jurisdictions": [
+      "Russia"
+    ]
+  },
+  "3at": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "a benefit corporation": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "a c": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "a limited partnership": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "a religious society": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "a spol": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Czech Republic",
+      "Slovakia"
+    ]
+  },
+  "a/s": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "aa": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "aam": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "aat": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "ab": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Lithuania",
+      "Sweden",
+      "Switzerland",
+      "Finland"
+    ]
+  },
+  "abp": {
+    "type": "",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "abv": {
+    "type": "",
+    "jurisdictions": [
+      "Sint Maarten"
+    ]
+  },
+  "ac": {
+    "type": "",
+    "jurisdictions": [
+      "Costa Rica"
+    ]
+  },
+  "ad": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Bosnia / Herzegovina",
+      "Brazil",
+      "Bulgaria",
+      "Macedonia",
+      "Serbia",
+      "North Macedonia"
+    ]
+  },
+  "adsic": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "adsitz": {
+    "type": "",
+    "jurisdictions": [
+      "Brazil",
+      "Bulgaria"
+    ]
+  },
+  "ae": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "aeie": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "af": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico",
+      "Romania"
+    ]
+  },
+  "ag": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "Austria",
+      "Germany",
+      "Belgium",
+      "Liechtenstein",
+      "Switzerland"
+    ]
+  },
+  "ag & co kgaa": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "ag & co ohg": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "ages": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "agmsz": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "aie": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "aif": {
+    "type": "",
+    "jurisdictions": [
+      "India"
+    ]
+  },
+  "aif - sub scheme": {
+    "type": "",
+    "jurisdictions": [
+      "India"
+    ]
+  },
+  "aif scheme": {
+    "type": "",
+    "jurisdictions": [
+      "India"
+    ]
+  },
+  "aisbl": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "aj": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Uzbekistan"
+    ]
+  },
+  "akc spol": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Czech Republic",
+      "Slovakia"
+    ]
+  },
+  "am": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "amba": {
+    "type": "",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "ambasciate": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ambassade": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "an incorporated limited partnership": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "and co": {
+    "type": "Partnership",
+    "jurisdictions": []
+  },
+  "and company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "anl": {
+    "type": "",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "ans": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "apb": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "aps": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "arl": {
+    "type": "",
+    "jurisdictions": [
+      "Jersey"
+    ]
+  },
+  "as": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Czech Republic",
+      "Estonia",
+      "Latvia",
+      "Norway",
+      "Slovakia"
+    ]
+  },
+  "as oy": {
+    "type": "",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "asa": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "asbl": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium",
+      "Luxembourg"
+    ]
+  },
+  "asbl dpu": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "asc": {
+    "type": "",
+    "jurisdictions": [
+      "Azerbaijan"
+    ]
+  },
+  "asoy": {
+    "type": "",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "ass'n": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "assep": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "assn": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "assoc": {
+    "type": "",
+    "jurisdictions": [
+      "Brazil",
+      "United States of America"
+    ]
+  },
+  "association": {
+    "type": "",
+    "jurisdictions": [
+      "Canada",
+      "United States of America"
+    ]
+  },
+  "at": {
+    "type": "",
+    "jurisdictions": [
+      "Ukraine"
+    ]
+  },
+  "aus unt": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ausl ag & ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ausl gen & gmbh": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ausl rechtsform": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "avv": {
+    "type": "",
+    "jurisdictions": [
+      "Aruba"
+    ]
+  },
+  "ay": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "aü": {
+    "type": "",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "aş": {
+    "type": "",
+    "jurisdictions": [
+      "Turkey"
+    ]
+  },
+  "ba": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "bab": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "banka - a s": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "banka-štátpeňažústav": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "bbl": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "bc": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "bencom": {
+    "type": "",
+    "jurisdictions": [
+      "United Kingdom"
+    ]
+  },
+  "benefit corporation": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "bezirk": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "bhd": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Malaysia",
+      "Singapore",
+      "Brunei Darussalam"
+    ]
+  },
+  "bi": {
+    "type": "",
+    "jurisdictions": [
+      "Kosovo",
+      "Lithuania"
+    ]
+  },
+  "bl": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "bm": {
+    "type": "",
+    "jurisdictions": [
+      "Israel"
+    ]
+  },
+  "bn": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "bo": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "botschaft": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "br": {
+    "type": "",
+    "jurisdictions": [
+      "United Kingdom"
+    ]
+  },
+  "branch rc": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "brf": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "brl": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "bt": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Hungary",
+      "United States of America"
+    ]
+  },
+  "bund": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "bv": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Netherlands",
+      "Aruba",
+      "Belgium",
+      "Sint Maarten"
+    ]
+  },
+  "bv bvba": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bv cva": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bv cvba": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bv cvoa": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bv gcv": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bv lv": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bv nv": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bv pr": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bv vof": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bvba": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "bvba so": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "c por a": {
+    "type": "",
+    "jurisdictions": [
+      "Dominican Republic"
+    ]
+  },
+  "c/a": {
+    "type": "",
+    "jurisdictions": [
+      "Brazil"
+    ]
+  },
+  "ca": {
+    "type": "",
+    "jurisdictions": [
+      "Ecuador",
+      "United States of America"
+    ]
+  },
+  "caisee populaire ltée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "caisse populaire": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "caisse populaire limitée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "cant publ co": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "canton": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "cantonal administration": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "cantone": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "cb": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "cc": {
+    "type": "",
+    "jurisdictions": [
+      "South Africa"
+    ]
+  },
+  "ccc": {
+    "type": "",
+    "jurisdictions": [
+      "United Kingdom"
+    ]
+  },
+  "ccsda": {
+    "type": "",
+    "jurisdictions": [
+      "Ecuador"
+    ]
+  },
+  "cdc": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "cemix": {
+    "type": "",
+    "jurisdictions": [
+      "Ecuador"
+    ]
+  },
+  "cer": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "cga": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "chartered": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "chtd": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "cia ltda": {
+    "type": "",
+    "jurisdictions": [
+      "Ecuador"
+    ]
+  },
+  "cias": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "cic": {
+    "type": "",
+    "jurisdictions": [
+      "United Kingdom",
+      "Canada"
+    ]
+  },
+  "cio": {
+    "type": "",
+    "jurisdictions": [
+      "United Kingdom"
+    ]
+  },
+  "clf": {
+    "type": "",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "clg": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "cn": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "cncol": {
+    "type": "",
+    "jurisdictions": [
+      "Ecuador"
+    ]
+  },
+  "co": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "United States of America",
+      "Canada"
+    ]
+  },
+  "co inc": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "United States"
+    ]
+  },
+  "co ltd": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Japan",
+      "Thailand",
+      "Taiwan"
+    ]
+  },
+  "co-op": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Canada",
+      "United Kingdom",
+      "United States of America"
+    ]
+  },
+  "co-op inc": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "co-op incorporated": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "co-op incorporée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "co-op limited": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Canada"
+    ]
+  },
+  "co-op limitée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "co-op ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Canada"
+    ]
+  },
+  "co-operative": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Canada",
+      "United States of America"
+    ]
+  },
+  "co-operative and limited": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "co-operative inc": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "co-operative incorporated": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "co-operative limited": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Canada"
+    ]
+  },
+  "co-operative ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Canada"
+    ]
+  },
+  "co-opérative and limitée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "communauté religieuse": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "commune": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "community interest company": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "commv": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "commva": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "compagnie de fiducie": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "compagnie de prêt": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "compagnie fiduciaire": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "company": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "United States of America",
+      "Canada"
+    ]
+  },
+  "company, co": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "comune": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "condominium corporation": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "confederazione": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "confédération": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "consorzio": {
+    "type": "",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "coop": {
+    "type": "",
+    "jurisdictions": [
+      "Philippines",
+      "Australia",
+      "Bulgaria",
+      "Canada",
+      "Greece",
+      "Mauritius",
+      "New Zealand",
+      "United States of America"
+    ]
+  },
+  "coop & sagl estero": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "coop & sarl étranger": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "coop limited": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "coop ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "cooperation": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "cooperative": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Canada",
+      "United States of America"
+    ]
+  },
+  "cooperative inc": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "cooperative incorporated": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "cooperative limited": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Canada"
+    ]
+  },
+  "cooperative ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Canada"
+    ]
+  },
+  "coopératif": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "coopération": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "coopérative": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "coopérative limitée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "coopérative ltée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "corp": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "Philippines",
+      "United States of America",
+      "Canada",
+      "Virgin Islands, British"
+    ]
+  },
+  "corp diritto pubb": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "corp droit public": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "corp publ co": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "corporation": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "United States of America",
+      "Canada"
+    ]
+  },
+  "corporation de fiducie": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "corporation de prêt": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "corporation fiduciaire": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "coöp": {
+    "type": "",
+    "jurisdictions": [
+      "Netherlands"
+    ]
+  },
+  "coöperatie": {
+    "type": "",
+    "jurisdictions": [
+      "Netherlands"
+    ]
+  },
+  "cp": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "cpt": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "cra": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "crc": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "credit union": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "credit union limited": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "credit union ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "crl": {
+    "type": "",
+    "jurisdictions": [
+      "Portugal"
+    ]
+  },
+  "csl": {
+    "type": "",
+    "jurisdictions": [
+      "Seychelles"
+    ]
+  },
+  "cti": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "ctr": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "cuma": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "cv": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Netherlands",
+      "Belgium",
+      "Sint Maarten",
+      "Suriname"
+    ]
+  },
+  "cv pr": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "cva so": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "cvba": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "cvba pr": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "cvba so": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "cvoa": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "cvoa cd": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "cvoa so": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "cxa": {
+    "type": "",
+    "jurisdictions": [
+      "Dominican Republic"
+    ]
+  },
+  "cyf": {
+    "type": "",
+    "jurisdictions": [
+      "United Kingdom"
+    ]
+  },
+  "cía ltda": {
+    "type": "",
+    "jurisdictions": [
+      "Guatemala"
+    ]
+  },
+  "cía s en c": {
+    "type": "",
+    "jurisdictions": [
+      "Colombia",
+      "Guatemala"
+    ]
+  },
+  "cía sca": {
+    "type": "",
+    "jurisdictions": [
+      "Colombia"
+    ]
+  },
+  "cía, sca": {
+    "type": "",
+    "jurisdictions": [
+      "Guatemala"
+    ]
+  },
+  "da": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "dac – (limited by guarantee)": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "dac – (limited by shares)": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "dat": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Ukraine"
+    ]
+  },
+  "dba": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "dd": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Bosnia / Herzegovina",
+      "Croatia",
+      "Slovenia"
+    ]
+  },
+  "de c v": {
+    "type": "",
+    "jurisdictions": [
+      "Honduras"
+    ]
+  },
+  "distr publ co": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "distretto": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "district": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "district administration": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "district improvement company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "dno": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Bosnia / Herzegovina",
+      "Slovenia"
+    ]
+  },
+  "doo": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Bosnia / Herzegovina",
+      "Croatia",
+      "Macedonia",
+      "Serbia",
+      "Slovenia",
+      "North Macedonia"
+    ]
+  },
+  "dooel": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Macedonia"
+    ]
+  },
+  "doplnková dôchodpoisť": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "dp": {
+    "type": "",
+    "jurisdictions": [
+      "Serbia"
+    ]
+  },
+  "družstevný podnik poľ": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "dvz": {
+    "type": "",
+    "jurisdictions": [
+      "Slovenia"
+    ]
+  },
+  "dzzd": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "e k": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "e kffr": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "e kfm": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "ead": {
+    "type": "",
+    "jurisdictions": [
+      "Brazil",
+      "Bulgaria"
+    ]
+  },
+  "eb": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "ebvba": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "ebvba so": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "ec": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "ed": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "edo": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "ee": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "eeig": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria",
+      "Gibraltar",
+      "Ireland",
+      "Lithuania",
+      "Malta",
+      "Sweden",
+      "United Kingdom"
+    ]
+  },
+  "eesv": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium",
+      "Netherlands"
+    ]
+  },
+  "eg": {
+    "type": "",
+    "jurisdictions": [
+      "Germany",
+      "Liechtenstein"
+    ]
+  },
+  "egen": {
+    "type": "",
+    "jurisdictions": [
+      "Liechtenstein"
+    ]
+  },
+  "egiu": {
+    "type": "",
+    "jurisdictions": [
+      "Croatia"
+    ]
+  },
+  "egiz": {
+    "type": "",
+    "jurisdictions": [
+      "Slovenia"
+    ]
+  },
+  "egts": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "ehf": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Iceland"
+    ]
+  },
+  "ei": {
+    "type": "",
+    "jurisdictions": [
+      "France",
+      "Luxembourg"
+    ]
+  },
+  "einfache gesellsch": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "einzelfirma": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "eireli": {
+    "type": "",
+    "jurisdictions": [
+      "Brazil"
+    ]
+  },
+  "eirl": {
+    "type": "",
+    "jurisdictions": [
+      "Chile",
+      "Dominican Republic",
+      "Costa Rica",
+      "Paraguay",
+      "Peru"
+    ]
+  },
+  "ek": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "ek för": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "ekb": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "ekd": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "ekg": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "ekgmsz": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "electric membership corporation": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "elp": {
+    "type": "",
+    "jurisdictions": [
+      "Cayman Islands"
+    ]
+  },
+  "embassy": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "emc": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "emhü": {
+    "type": "",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "enk": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "ent": {
+    "type": "",
+    "jurisdictions": [
+      "Philippines"
+    ]
+  },
+  "ent e": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "ent etrangère": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ent pub cantonale": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ent pub communale": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ent pub corpor": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ent pub district": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ent pub fédérale": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "eog": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "eood": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "ep": {
+    "type": "",
+    "jurisdictions": [
+      "Ecuador",
+      "Brazil",
+      "Luxembourg"
+    ]
+  },
+  "epe": {
+    "type": "",
+    "jurisdictions": [
+      "Greece",
+      "Mexico"
+    ]
+  },
+  "epp": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "erl": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "esv": {
+    "type": "Joint Venture",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "esv so": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "et": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Brazil",
+      "Bulgaria"
+    ]
+  },
+  "etat": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "etbg": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "etspubli": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "eu": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Austria",
+      "Columbia",
+      "Colombia",
+      "Paraguay"
+    ]
+  },
+  "eurl": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "európzoskuphospzáujm": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "európzoskupúzemspol": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "ev": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Germany",
+      "Hungary",
+      "Liechtenstein"
+    ]
+  },
+  "ewiv": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium",
+      "Germany",
+      "Liechtenstein"
+    ]
+  },
+  "eøfg": {
+    "type": "",
+    "jurisdictions": [
+      "Denmark",
+      "Norway"
+    ]
+  },
+  "fa": {
+    "type": "",
+    "jurisdictions": [
+      "Indonesia"
+    ]
+  },
+  "fab": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "fcp": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "fcr": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "fcr-pyme": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "fdn": {
+    "type": "",
+    "jurisdictions": [
+      "Guernsey"
+    ]
+  },
+  "fed publ co": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "federal administration": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "fi": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "fiamm": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "fie": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "fii": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "fim": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "fip": {
+    "type": "",
+    "jurisdictions": [
+      "Panama"
+    ]
+  },
+  "fkf": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "fmba": {
+    "type": "",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "fo v rdis": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "fo-slobpovolanie": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "fo-slobpovolanie v or": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "fof": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "fon": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "fondpriv": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "fop": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Ukraine"
+    ]
+  },
+  "foreign coop & ltdco": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "foreign enterprise": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "foreign legal nature": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "foreign plc": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "fp": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "fund": {
+    "type": "",
+    "jurisdictions": [
+      "Brazil"
+    ]
+  },
+  "fup": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "g/s": {
+    "type": "",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "gag": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "gar": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "gbhsz": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "gbr": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "gcw so": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "geie": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium",
+      "France",
+      "Romania"
+    ]
+  },
+  "gemeinde": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "gen": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "general partnership": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "genmbh": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "genmubh": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "gesbr": {
+    "type": "",
+    "jurisdictions": [
+      "Austria"
+    ]
+  },
+  "gesmbh": {
+    "type": "",
+    "jurisdictions": [
+      "Austria",
+      "Liechtenstein"
+    ]
+  },
+  "ggmbh": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "gie": {
+    "type": "Joint Venture",
+    "jurisdictions": [
+      "Belgium",
+      "France",
+      "Luxembourg",
+      "Romania"
+    ]
+  },
+  "gie fs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "gip": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "giu": {
+    "type": "",
+    "jurisdictions": [
+      "Croatia"
+    ]
+  },
+  "giz": {
+    "type": "",
+    "jurisdictions": [
+      "Slovenia"
+    ]
+  },
+  "gk": {
+    "type": "",
+    "jurisdictions": [
+      "Japan"
+    ]
+  },
+  "gmbh": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Germany",
+      "Switzerland",
+      "Austria",
+      "Belgium",
+      "Liechtenstein"
+    ]
+  },
+  "gmbh & co kg": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "gmbh & co kgaa": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "gmbh & co ohg": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "gmbh ug": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "gmuhgb": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "gns": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "gp": {
+    "type": "",
+    "jurisdictions": [
+      "Cambodia",
+      "Canada",
+      "United States of America"
+    ]
+  },
+  "gruppo consortile": {
+    "type": "",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "gte": {
+    "type": "Non-Profit",
+    "jurisdictions": [
+      "Nigeria"
+    ]
+  },
+  "guhsz": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "gvorp": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "hb": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "hf": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Iceland",
+      "Norway"
+    ]
+  },
+  "hsz": {
+    "type": "",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "hü": {
+    "type": "",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "i&ps": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "i/s": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "iap": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "ibc": {
+    "type": "",
+    "jurisdictions": [
+      "Seychelles"
+    ]
+  },
+  "icav": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "ii": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania",
+      "Romania"
+    ]
+  },
+  "iic": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "ij": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "ik": {
+    "type": "",
+    "jurisdictions": [
+      "Latvia"
+    ]
+  },
+  "ike": {
+    "type": "",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "iks": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "ilp": {
+    "type": "",
+    "jurisdictions": [
+      "Australia",
+      "Ireland",
+      "Jersey"
+    ]
+  },
+  "imp pubb cantonale": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "imp pubb comunale": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "imp pubb corpora": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "imp pubb distretto": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "imp pubb federale": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "imp str": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "inc": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "Philippines",
+      "United States of America",
+      "Australia",
+      "Canada",
+      "Jersey",
+      "South Africa",
+      "Virgin Islands, British"
+    ]
+  },
+  "inc co": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "inc limited": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "incorporated": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "United States of America",
+      "Canada"
+    ]
+  },
+  "incorporated limited partnership": {
+    "type": "",
+    "jurisdictions": [
+      "Jersey"
+    ]
+  },
+  "incorporated limited partnerships": {
+    "type": "",
+    "jurisdictions": [
+      "Jersey"
+    ]
+  },
+  "incorporation": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "incorporee": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "indigenous corporation": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "individually owned co": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "indivisioni": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "indivisions": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "inst droit public": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "inst öff recht": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "int organisation": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "internat org": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "invag": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "iná orgverejnej správy": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "iné pracvysokej školy": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "isbl": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "ist dir pubblico": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "ivog": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "ivs": {
+    "type": "",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "ivzw": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "izw": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "jdoo": {
+    "type": "",
+    "jurisdictions": [
+      "Croatia"
+    ]
+  },
+  "jednoduchá spol na akcie": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "jednotželsprávúradu": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "jednštátželtechinš": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "jedzboru ochrany žel": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "jp": {
+    "type": "",
+    "jurisdictions": [
+      "Serbia"
+    ]
+  },
+  "jso": {
+    "type": "",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "jtd": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Macedonia",
+      "Croatia",
+      "North Macedonia"
+    ]
+  },
+  "jv": {
+    "type": "",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "k/s": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "kanton": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "kb": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Sweden",
+      "Finland",
+      "Kosovo",
+      "Lithuania"
+    ]
+  },
+  "kbe": {
+    "type": "",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "kd": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Brazil",
+      "Bulgaria",
+      "Macedonia",
+      "Serbia",
+      "Slovenia",
+      "Croatia",
+      "North Macedonia"
+    ]
+  },
+  "kda": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Brazil",
+      "Bulgaria",
+      "Macedonia",
+      "North Macedonia"
+    ]
+  },
+  "kdd": {
+    "type": "",
+    "jurisdictions": [
+      "Slovenia"
+    ]
+  },
+  "keg": {
+    "type": "",
+    "jurisdictions": [
+      "Austria"
+    ]
+  },
+  "kf": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "kft": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "kg": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Austria",
+      "Germany",
+      "Liechtenstein"
+    ]
+  },
+  "kgaa": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Germany",
+      "Belgium"
+    ]
+  },
+  "kgaa & co kg": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "kgaamsz": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "khf": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "kht": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "kk": {
+    "type": "",
+    "jurisdictions": [
+      "Japan"
+    ]
+  },
+  "kkt": {
+    "type": "",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "ko": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "kollektivgesellsch": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "kollşti": {
+    "type": "",
+    "jurisdictions": [
+      "Turkey"
+    ]
+  },
+  "kom spol": {
+    "type": "",
+    "jurisdictions": [
+      "Czech Republic",
+      "Slovakia"
+    ]
+  },
+  "kommandit kapitalanlagen": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "kommandit-ag": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "kommanditgesellsch": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "kommg": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "kompani e huaj": {
+    "type": "",
+    "jurisdictions": [
+      "Kosovo"
+    ]
+  },
+  "komşti": {
+    "type": "",
+    "jurisdictions": [
+      "Turkey"
+    ]
+  },
+  "koop": {
+    "type": "",
+    "jurisdictions": [
+      "Turkey"
+    ]
+  },
+  "ks": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Czech Republic",
+      "Latvia",
+      "Norway",
+      "Slovakia"
+    ]
+  },
+  "kt": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Ukraine"
+    ]
+  },
+  "kv": {
+    "type": "Joint Venture",
+    "jurisdictions": [
+      "Bosnia / Herzegovina",
+      "Hungary"
+    ]
+  },
+  "ky": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "kü": {
+    "type": "",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "l p": {
+    "type": "",
+    "jurisdictions": [
+      "Jersey"
+    ]
+  },
+  "l3c": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "la paroisse catholique ukrainienne de": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "lc": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "lca": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "lda": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Portugal"
+    ]
+  },
+  "ldc": {
+    "type": "",
+    "jurisdictions": [
+      "Cayman Islands"
+    ]
+  },
+  "ldt part coll invest": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "lf": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "lg": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "liability company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "liability ltd": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "liability partnership": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "limited": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Hong Kong",
+      "Israel",
+      "New Zealand",
+      "Pakistan",
+      "United Kingdom",
+      "United States of America",
+      "Australia",
+      "Canada",
+      "Gibraltar",
+      "Guernsey",
+      "Hong Kong, China",
+      "Ireland",
+      "Jersey",
+      "Malta",
+      "Singapore",
+      "South Africa",
+      "Switzerland"
+    ]
+  },
+  "limited by guarantee": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "limited company": {
+    "type": "",
+    "jurisdictions": [
+      "Canada",
+      "United States of America"
+    ]
+  },
+  "limited company and limited by guarantee": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "limited cooperative": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "limited cooperative association": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "limited corp": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "limited liability co": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "limited liability company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "limited liability limited partnership": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "limited liability partnership": {
+    "type": "",
+    "jurisdictions": [
+      "Canada",
+      "Guernsey",
+      "Jersey",
+      "Mauritius",
+      "Pakistan",
+      "Singapore",
+      "United Kingdom",
+      "United States of America"
+    ]
+  },
+  "limited liabilty company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "limited or ltd": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "limited partnership": {
+    "type": "",
+    "jurisdictions": [
+      "Canada",
+      "Gibraltar",
+      "Guernsey",
+      "Hong Kong, China",
+      "Jersey",
+      "Malta",
+      "Mauritius",
+      "New Zealand",
+      "Singapore",
+      "United Kingdom",
+      "United States of America"
+    ]
+  },
+  "limitee": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "limitée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "limted partnership": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "llc": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Philippines",
+      "United States of America",
+      "Cayman Islands"
+    ]
+  },
+  "lllp": {
+    "type": "Limited Liability Limited Partnership",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "llp": {
+    "type": "Limited Liability Partnership",
+    "jurisdictions": [
+      "Singapore",
+      "United Kingdom",
+      "United States of America",
+      "Bahamas",
+      "Canada",
+      "Gibraltar",
+      "Guernsey",
+      "India",
+      "Jersey",
+      "Malaysia",
+      "Mauritius",
+      "Pakistan"
+    ]
+  },
+  "loan company": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "loan corp": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "loan corporation": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "loc publ co": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "local administration": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "low-profit limited liability company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "lp": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Canada",
+      "United Kingdom",
+      "United States of America",
+      "Australia",
+      "Cayman Islands",
+      "Gibraltar",
+      "Guernsey",
+      "Hong Kong, China",
+      "Jersey",
+      "Malta",
+      "Mauritius",
+      "New Zealand",
+      "Seychelles",
+      "Singapore"
+    ]
+  },
+  "lpra": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "ltd": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Hong Kong",
+      "India",
+      "Israel",
+      "New Zealand",
+      "Nigeria",
+      "Pakistan",
+      "Philippines",
+      "Singapore",
+      "United Kingdom",
+      "United States of America",
+      "Australia",
+      "Bahamas",
+      "Canada",
+      "Cayman Islands",
+      "Gibraltar",
+      "Guernsey",
+      "Hong Kong, China",
+      "Ireland",
+      "Jersey",
+      "Malaysia",
+      "Malta",
+      "Mauritius",
+      "South Africa",
+      "Switzerland",
+      "Virgin Islands, British"
+    ]
+  },
+  "ltd co": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "ltd co-op": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "ltd incorporated": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "ltd liability co": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "ltd liability company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "ltd partnership": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland",
+      "United States of America"
+    ]
+  },
+  "ltd şti": {
+    "type": "",
+    "jurisdictions": [
+      "Turkey"
+    ]
+  },
+  "ltda": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Guatemala"
+    ]
+  },
+  "ltee": {
+    "type": "",
+    "jurisdictions": [
+      "Canada",
+      "Mauritius"
+    ]
+  },
+  "ltée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "lv": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "mb": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Lithuania",
+      "Sweden"
+    ]
+  },
+  "mbe": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "mbh & co kg": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "mchj": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Uzbekistan"
+    ]
+  },
+  "medzinár org a združ": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "mepe": {
+    "type": "",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "mesto": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "mesto (o,múrad)": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "mmc": {
+    "type": "",
+    "jurisdictions": [
+      "Azerbaijan"
+    ]
+  },
+  "mpo": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "mps": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "mrl": {
+    "type": "",
+    "jurisdictions": [
+      "Panama"
+    ]
+  },
+  "ms": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "mtü": {
+    "type": "",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "na": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "natura guiri estera": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "nature jur étran": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "nbs": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "neziskorgposkytvšeobprospslužby": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "nl": {
+    "type": "No Liability",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "no liability": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "np": {
+    "type": "",
+    "jurisdictions": [
+      "Kosovo"
+    ]
+  },
+  "npc": {
+    "type": "",
+    "jurisdictions": [
+      "South Africa"
+    ]
+  },
+  "nsh": {
+    "type": "",
+    "jurisdictions": [
+      "Kosovo"
+    ]
+  },
+  "nuf": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "nv": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "Netherlands",
+      "Aruba",
+      "Belgium",
+      "Sint Maarten",
+      "Suriname"
+    ]
+  },
+  "nv pr": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "nv so": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "nyrt": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "oaj": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Uzbekistan"
+    ]
+  },
+  "oao": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "Russia"
+    ]
+  },
+  "oba": {
+    "type": "",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "obec": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "obec, mesto (o,múrad)": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "oblast závod poisťovne": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "oblorgjednotka čsd": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "obrt": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Croatia"
+    ]
+  },
+  "od": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Serbia"
+    ]
+  },
+  "odo": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "odštepný závod v or": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "oe": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "oeg": {
+    "type": "",
+    "jurisdictions": [
+      "Austria"
+    ]
+  },
+  "ofb": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "ofe": {
+    "type": "",
+    "jurisdictions": [
+      "Poland"
+    ]
+  },
+  "ofp": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "og": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Austria"
+    ]
+  },
+  "ohf": {
+    "type": "",
+    "jurisdictions": [
+      "Iceland"
+    ]
+  },
+  "ohg": {
+    "type": "",
+    "jurisdictions": [
+      "Germany",
+      "Austria",
+      "Belgium"
+    ]
+  },
+  "ohg mbh": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "ohgmsz": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "oi": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "ok": {
+    "type": "",
+    "jurisdictions": [
+      "Finland",
+      "Uzbekistan",
+      "Kosovo"
+    ]
+  },
+  "ong": {
+    "type": "",
+    "jurisdictions": [
+      "Romania"
+    ]
+  },
+  "onp": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "ood": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "ooo": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Russia"
+    ]
+  },
+  "op": {
+    "type": "",
+    "jurisdictions": [
+      "Kosovo"
+    ]
+  },
+  "ophlm": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "or co-op": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "or inc": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "or ltd professional corporation or pc for those rendering professional services": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "org internationales": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "org internazionali": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "org zložka": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "orgjednotka združenia": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "orgjednpolstrany,hn": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "orgzložka prísporg": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "osk": {
+    "type": "",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "oth": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "other": {
+    "type": "",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "ovee": {
+    "type": "",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "owm": {
+    "type": "",
+    "jurisdictions": [
+      "Netherlands",
+      "Sint Maarten"
+    ]
+  },
+  "oy": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "oyj": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "oü": {
+    "type": "",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "p/s": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "pa": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "pac": {
+    "type": "",
+    "jurisdictions": [
+      "United Kingdom"
+    ]
+  },
+  "partg": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "partg mbb": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "partnership": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "partnership (general)": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "pbc": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "pc": {
+    "type": "Professional Corporation",
+    "jurisdictions": [
+      "Canada",
+      "Mauritius",
+      "United States of America"
+    ]
+  },
+  "pcc": {
+    "type": "",
+    "jurisdictions": [
+      "Seychelles"
+    ]
+  },
+  "pdb": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "peec": {
+    "type": "",
+    "jurisdictions": [
+      "Cambodia"
+    ]
+  },
+  "per": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "petr": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "pfa": {
+    "type": "",
+    "jurisdictions": [
+      "Romania"
+    ]
+  },
+  "pfi": {
+    "type": "",
+    "jurisdictions": [
+      "Romania"
+    ]
+  },
+  "pgbhsz": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "pgmbh": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "pgmbhma": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "pl": {
+    "type": "",
+    "jurisdictions": [
+      "Greece"
+    ]
+  },
+  "plc": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Nigeria",
+      "United Kingdom",
+      "Gibraltar",
+      "Ireland",
+      "Jersey",
+      "Malta",
+      "Mauritius",
+      "Switzerland",
+      "United States of America"
+    ]
+  },
+  "plc ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Cambodia"
+    ]
+  },
+  "pll": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "pllc": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Brazil",
+      "United States of America"
+    ]
+  },
+  "pllp": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "pmbhsz": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "pobočka štátpeňažúst": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "podnik alebo hospzar": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "podnik so zahrmajúč": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "podnik zahr osoby": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "podnik zahr osoby, org zložka": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "poisťovna - a s": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "poisťovňa - š p": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "pool inc": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "pool incorporated": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "pool limited": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "pool ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "power att": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "poľnohospodárdružstvo": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "pp": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Poland",
+      "Ukraine",
+      "Lithuania"
+    ]
+  },
+  "pr": {
+    "type": "",
+    "jurisdictions": [
+      "Serbia"
+    ]
+  },
+  "priv st": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "private": {
+    "type": "Private Company",
+    "jurisdictions": []
+  },
+  "procura": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "procuration": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "prof corp": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "professional corporation": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "professional corporation or pc": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "professional limited liability company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "professional service corporation": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "professonal limited liability company": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "prokura": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "proprietary": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "proprietary limited": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "proprietary ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "prst": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "ps": {
+    "type": "",
+    "jurisdictions": [
+      "Latvia",
+      "Belgium",
+      "Lithuania"
+    ]
+  },
+  "psc": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "pse": {
+    "type": "",
+    "jurisdictions": [
+      "India"
+    ]
+  },
+  "psu": {
+    "type": "",
+    "jurisdictions": [
+      "India"
+    ]
+  },
+  "pt": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Indonesia",
+      "Ukraine",
+      "Mauritius"
+    ]
+  },
+  "ptc": {
+    "type": "",
+    "jurisdictions": [
+      "Gibraltar"
+    ]
+  },
+  "pte": {
+    "type": "Private Company",
+    "jurisdictions": [
+      "Singapore"
+    ]
+  },
+  "pte ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Cambodia",
+      "Singapore",
+      "Malaysia"
+    ]
+  },
+  "pty": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "pty limited": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "pty ltd": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Australia",
+      "South Africa"
+    ]
+  },
+  "pub sec inst": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "public benefit corporation": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "public corporation": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "puc": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "puc / uc": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "pulc": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "pulc / uc": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "pvt ltd": {
+    "type": "Limited",
+    "jurisdictions": [
+      "India",
+      "Pakistan",
+      "Sri Lanka"
+    ]
+  },
+  "pzo": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "qk": {
+    "type": "Joint Venture",
+    "jurisdictions": [
+      "Uzbekistan"
+    ]
+  },
+  "qmj": {
+    "type": "",
+    "jurisdictions": [
+      "Uzbekistan"
+    ]
+  },
+  "qsc": {
+    "type": "",
+    "jurisdictions": [
+      "Azerbaijan"
+    ]
+  },
+  "ra": {
+    "type": "",
+    "jurisdictions": [
+      "Romania"
+    ]
+  },
+  "ragione individuale": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "raison individuelle": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "rb": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "registered limited liability partnership": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "registered ltd": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "registered partnership having limited liability": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "reit": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "reit-ag": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "rhf": {
+    "type": "",
+    "jurisdictions": [
+      "Norway"
+    ]
+  },
+  "rlllp": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "rllp": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "rllp, llp, rllp, llp": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "rntbc": {
+    "type": "",
+    "jurisdictions": [
+      "Australia"
+    ]
+  },
+  "rp io": {
+    "type": "",
+    "jurisdictions": [
+      "Netherlands"
+    ]
+  },
+  "rt": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "s a": {
+    "type": "",
+    "jurisdictions": [
+      "Dominican Republic",
+      "Mexico"
+    ]
+  },
+  "s a de c v": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s a de c v, f i de c": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s a de c v, f i de o l": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s a de c v, f i de r v": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s a de c v, f i en i d": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s a de cv, afore": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s a de cv, siefore": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s a s": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s a s de c v": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s agr": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "s c": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s civil": {
+    "type": "",
+    "jurisdictions": [
+      "Peru"
+    ]
+  },
+  "s civil de r l": {
+    "type": "",
+    "jurisdictions": [
+      "Peru"
+    ]
+  },
+  "s com": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "s coop": {
+    "type": "",
+    "jurisdictions": [
+      "Argentina"
+    ]
+  },
+  "s coop e": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "s de r l": {
+    "type": "",
+    "jurisdictions": [
+      "Honduras",
+      "Mexico"
+    ]
+  },
+  "s de r l de c v": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s de r l de i p de c v": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s de rl": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s de rl mi": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s de s s": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s en c": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Chile",
+      "Mexico",
+      "Costa Rica",
+      "Dominican Republic",
+      "Honduras",
+      "Peru",
+      "Spain"
+    ]
+  },
+  "s en c de c v": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s en c por a": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico",
+      "Peru"
+    ]
+  },
+  "s en c por a de c v": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "s en cp": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "s r l": {
+    "type": "",
+    "jurisdictions": [
+      "Dominican Republic"
+    ]
+  },
+  "s&l": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "s-ie": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "s/a": {
+    "type": "",
+    "jurisdictions": [
+      "Brazil"
+    ]
+  },
+  "s/s": {
+    "type": "",
+    "jurisdictions": [
+      "Brazil"
+    ]
+  },
+  "sa": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Columbia",
+      "Dominican Republic",
+      "Ecuador",
+      "Guatemala",
+      "Haiti",
+      "Luxemborg",
+      "Mexico",
+      "Peru",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Spain",
+      "Switzerland",
+      "Belgium",
+      "Bolivia",
+      "Canada",
+      "Colombia",
+      "Costa Rica",
+      "Estonia",
+      "France",
+      "Greece",
+      "Honduras",
+      "Luxembourg",
+      "Norway",
+      "Panama",
+      "Paraguay",
+      "Virgin Islands, British"
+    ]
+  },
+  "sa de cv": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sa de cv, sofom enr": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sa de cv, sofom er": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sa dom estero": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "sa dpu": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sa fs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sa pi": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sa pi b": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sa pi de cv": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sa pi de cv, sofom er": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sa, sofom enr": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sa, sofom er": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "saa": {
+    "type": "",
+    "jurisdictions": [
+      "Peru"
+    ]
+  },
+  "sab": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sab de cv": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sab de cv, sofom enr": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sab sofom er": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sac": {
+    "type": "",
+    "jurisdictions": [
+      "Peru"
+    ]
+  },
+  "sacs": {
+    "type": "",
+    "jurisdictions": [
+      "Peru"
+    ]
+  },
+  "sad": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "sadom étran": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "sae": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Egypt"
+    ]
+  },
+  "sagl": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "sal": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Lebanon",
+      "Spain"
+    ]
+  },
+  "sam": {
+    "type": "",
+    "jurisdictions": [
+      "Bolivia"
+    ]
+  },
+  "samost prevádzkareň oú": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "samostatne podnikajúca fo": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "saoc": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Oman"
+    ]
+  },
+  "saog": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Oman"
+    ]
+  },
+  "sap": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "sapa": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "sapi": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sapi de cv, sofom enr": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sapib de cv": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sarf": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "sarl": {
+    "type": "Limited",
+    "jurisdictions": [
+      "France",
+      "Luxemborg",
+      "Switzerland",
+      "Luxembourg"
+    ]
+  },
+  "sas": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Columbia",
+      "Dominican Republic",
+      "France",
+      "Italy",
+      "Colombia",
+      "Luxembourg"
+    ]
+  },
+  "saspj": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sasu": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "sat": {
+    "type": "",
+    "jurisdictions": [
+      "Colombia",
+      "Spain"
+    ]
+  },
+  "sau": {
+    "type": "",
+    "jurisdictions": [
+      "Argentina"
+    ]
+  },
+  "sb": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "sc": {
+    "type": "",
+    "jurisdictions": [
+      "Poland",
+      "Spain",
+      "Belgium",
+      "Bolivia",
+      "Costa Rica",
+      "Greece",
+      "Italy",
+      "Luxembourg",
+      "Panama",
+      "Paraguay",
+      "Peru"
+    ]
+  },
+  "sc de a p": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sc de a p de c v": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sc de rl de cv": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sc dpu": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sc sa": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sc sagr": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sc sca": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sc scri": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sc scrl": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sc scs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sc snc": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sc sprl": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sca": {
+    "type": "Limited Liability Partnership",
+    "jurisdictions": [
+      "Belgium",
+      "Columbia",
+      "France",
+      "Romania",
+      "Bolivia",
+      "Paraguay"
+    ]
+  },
+  "sca fs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "scarl": {
+    "type": "",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "sccl": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "sce": {
+    "type": "",
+    "jurisdictions": [
+      "Austria",
+      "Belgium",
+      "Croatia",
+      "Estonia",
+      "Finland",
+      "Germany",
+      "Liechtenstein",
+      "Luxembourg",
+      "Netherlands",
+      "Norway",
+      "Romania",
+      "Sweden"
+    ]
+  },
+  "sce i": {
+    "type": "",
+    "jurisdictions": [
+      "Argentina"
+    ]
+  },
+  "sce-selskab": {
+    "type": "",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "sci": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "scl": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "scl de cv": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "scom p a": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "scom:pap": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "scomm": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "scomp": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "scoop": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "scoopp": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "scop": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "scp": {
+    "type": "",
+    "jurisdictions": [
+      "Brazil",
+      "Spain"
+    ]
+  },
+  "scpa": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Argentina"
+    ]
+  },
+  "scpi": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "scr": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "scr-pyme": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "scra": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "scri": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "scri cp": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "scri fs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "scrl": {
+    "type": "",
+    "jurisdictions": [
+      "Italy",
+      "Belgium"
+    ]
+  },
+  "scrl dpu": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "scrl fs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "scs": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Belgium",
+      "France",
+      "Romania",
+      "Bolivia",
+      "Brazil"
+    ]
+  },
+  "scs fs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sd": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Brazil",
+      "Bulgaria",
+      "Lithuania"
+    ]
+  },
+  "sd/s-ie": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "sdc": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sdis": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "sdn bhd": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Malaysia",
+      "Singapore",
+      "Brunei Darussalam"
+    ]
+  },
+  "se": {
+    "type": "",
+    "jurisdictions": [
+      "Argentina",
+      "Austria",
+      "Belgium",
+      "Croatia",
+      "Estonia",
+      "Finland",
+      "Germany",
+      "Gibraltar",
+      "Hungary",
+      "Iceland",
+      "Ireland",
+      "Latvia",
+      "Liechtenstein",
+      "Malta",
+      "Netherlands",
+      "Norway",
+      "Poland",
+      "Romania",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "United Kingdom"
+    ]
+  },
+  "se-selskab": {
+    "type": "",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "sec": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "seca": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "secs": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Luxemborg",
+      "Luxembourg"
+    ]
+  },
+  "secsp": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "sem": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "senc": {
+    "type": "",
+    "jurisdictions": [
+      "Canada",
+      "Luxembourg"
+    ]
+  },
+  "sencrl": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "sep": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium",
+      "France"
+    ]
+  },
+  "separate limited partnership": {
+    "type": "",
+    "jurisdictions": [
+      "Jersey"
+    ]
+  },
+  "separate limited partnerships": {
+    "type": "",
+    "jurisdictions": [
+      "Jersey"
+    ]
+  },
+  "sepcav": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "ses": {
+    "type": "Non-Profit",
+    "jurisdictions": [
+      "Iceland"
+    ]
+  },
+  "sezc": {
+    "type": "",
+    "jurisdictions": [
+      "Cayman Islands"
+    ]
+  },
+  "sf": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "Iceland",
+      "Norway",
+      "Portugal",
+      "Sweden",
+      "United States of America"
+    ]
+  },
+  "sgps": {
+    "type": "",
+    "jurisdictions": [
+      "Portugal"
+    ]
+  },
+  "sgr": {
+    "type": "",
+    "jurisdictions": [
+      "Argentina",
+      "Chile",
+      "Spain"
+    ]
+  },
+  "sha": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Albania",
+      "Kosovo"
+    ]
+  },
+  "shpk": {
+    "type": "",
+    "jurisdictions": [
+      "Albania",
+      "Kosovo"
+    ]
+  },
+  "shr roľník": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "shr roľník v or": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "si": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "sia": {
+    "type": "",
+    "jurisdictions": [
+      "Latvia"
+    ]
+  },
+  "sic": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "sicaf": {
+    "type": "",
+    "jurisdictions": [
+      "Luxembourg"
+    ]
+  },
+  "sicav": {
+    "type": "Mutual Fund",
+    "jurisdictions": [
+      "France",
+      "Luxembourg",
+      "Spain"
+    ]
+  },
+  "sii": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "simple co": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "sivom": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "sivu": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "siz": {
+    "type": "",
+    "jurisdictions": [
+      "North Macedonia"
+    ]
+  },
+  "sj": {
+    "type": "",
+    "jurisdictions": [
+      "Poland"
+    ]
+  },
+  "ska": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Poland"
+    ]
+  },
+  "sl": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Spain",
+      "Costa Rica"
+    ]
+  },
+  "slf": {
+    "type": "",
+    "jurisdictions": [
+      "Iceland"
+    ]
+  },
+  "slhf": {
+    "type": "",
+    "jurisdictions": [
+      "Iceland"
+    ]
+  },
+  "sll": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "slne": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "slp": {
+    "type": "",
+    "jurisdictions": [
+      "France",
+      "Greece",
+      "Jersey",
+      "Spain"
+    ]
+  },
+  "slu": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "sm pte ltd": {
+    "type": "",
+    "jurisdictions": [
+      "Cambodia"
+    ]
+  },
+  "smba": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Denmark"
+    ]
+  },
+  "smc": {
+    "type": "",
+    "jurisdictions": [
+      "Pakistan"
+    ]
+  },
+  "snc": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Belgium",
+      "France",
+      "Italy",
+      "Romania",
+      "Brazil",
+      "Mexico"
+    ]
+  },
+  "snc fs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "soc": {
+    "type": "",
+    "jurisdictions": [
+      "South Africa"
+    ]
+  },
+  "soc com investimenti": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "soc com investissement": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "soc com per azioni": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "soc comm action": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "soc coop": {
+    "type": "",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "soc en commandite": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "soc in accomandita": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "soc nom collectif": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "soc nome collettivo": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "soccol": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Argentina"
+    ]
+  },
+  "societa' cooperativa": {
+    "type": "",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "societe": {
+    "type": "",
+    "jurisdictions": [
+      "Mauritius"
+    ]
+  },
+  "societe en commandite": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "society": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "società cooperativa": {
+    "type": "",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "sociál,zdravpoisťovňa": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "société d'intérêt communautaire": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "société de prêt": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "société fiduciaire": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "société à responabilité limitée": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "sogepa": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "sole proprietor": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "son": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sp": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Bosnia / Herzegovina",
+      "Cambodia",
+      "Canada",
+      "Slovenia",
+      "Greece"
+    ]
+  },
+  "sp z oo": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Poland"
+    ]
+  },
+  "sp zoo": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Poland"
+    ]
+  },
+  "spa": {
+    "type": "Corporation",
+    "jurisdictions": [
+      "Chile",
+      "Italy"
+    ]
+  },
+  "spc": {
+    "type": "",
+    "jurisdictions": [
+      "Cayman Islands",
+      "Virgin Islands, British"
+    ]
+  },
+  "spf": {
+    "type": "",
+    "jurisdictions": [
+      "Sint Maarten"
+    ]
+  },
+  "spfpl sa à directoire": {
+    "type": "",
+    "jurisdictions": [
+      "France"
+    ]
+  },
+  "spj": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Poland"
+    ]
+  },
+  "spk": {
+    "type": "Limited Partnership",
+    "jurisdictions": [
+      "Poland"
+    ]
+  },
+  "spol kom na akcie": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "spol s r o": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "spol s ro": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Czech Republic",
+      "Slovakia"
+    ]
+  },
+  "spoločenstvá vlastníkov": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "spoločná záujorgdruž": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "spp": {
+    "type": "Limited Liability Partnership",
+    "jurisdictions": [
+      "Poland"
+    ]
+  },
+  "spr": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "spr de rl de cv": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "sprl": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sprl fs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sprlu": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "sprlu fs": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "spółka z oo": {
+    "type": "Limited",
+    "jurisdictions": []
+  },
+  "sr": {
+    "type": "",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "src": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "srcp": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "srl": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Argentina",
+      "Dominican Republic",
+      "Italy",
+      "Romania",
+      "Belgium",
+      "Bolivia",
+      "Canada",
+      "Costa Rica",
+      "Panama",
+      "Paraguay",
+      "Peru",
+      "Spain"
+    ]
+  },
+  "srl dpu": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "srl semplificata": {
+    "type": "",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "srll": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "srlp": {
+    "type": "",
+    "jurisdictions": [
+      "Spain"
+    ]
+  },
+  "srls": {
+    "type": "",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "sro": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Czech Republic",
+      "Slovakia"
+    ]
+  },
+  "ss": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Italy"
+    ]
+  },
+  "ssb": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "ste": {
+    "type": "",
+    "jurisdictions": [
+      "Mauritius"
+    ]
+  },
+  "stg": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Austria"
+    ]
+  },
+  "stiftung & co kg": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "stiftung & co kgaa": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "suc de descendants": {
+    "type": "",
+    "jurisdictions": [
+      "Columbia"
+    ]
+  },
+  "succ rc": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "svojpomocpoľndružstvo": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "t:mi": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "tapui": {
+    "type": "Limited",
+    "jurisdictions": [
+      "New Zealand"
+    ]
+  },
+  "tdv": {
+    "type": "",
+    "jurisdictions": [
+      "Ukraine"
+    ]
+  },
+  "teo": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "the ukrainian catholic parish of": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "tksz": {
+    "type": "",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "tksz,": {
+    "type": "",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "tmi": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Finland"
+    ]
+  },
+  "tov": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Ukraine"
+    ]
+  },
+  "tp": {
+    "type": "",
+    "jurisdictions": [
+      "Croatia",
+      "North Macedonia"
+    ]
+  },
+  "tr": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "trust": {
+    "type": "",
+    "jurisdictions": [
+      "United States of America"
+    ]
+  },
+  "trust co": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "trust company": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "trust corp": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "trust corporation": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "trust reg": {
+    "type": "",
+    "jurisdictions": [
+      "Liechtenstein"
+    ]
+  },
+  "trustco": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "trustee company": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "trustee corp": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "trustee corporation": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "tsf": {
+    "type": "",
+    "jurisdictions": [
+      "Sweden"
+    ]
+  },
+  "tu": {
+    "type": "",
+    "jurisdictions": [
+      "Mauritius"
+    ]
+  },
+  "tub": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "tuw": {
+    "type": "",
+    "jurisdictions": [
+      "Poland"
+    ]
+  },
+  "tü": {
+    "type": "",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "tüh": {
+    "type": "",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "uab": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "uaim": {
+    "type": "",
+    "jurisdictions": [
+      "Mexico"
+    ]
+  },
+  "uc": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "ud": {
+    "type": "",
+    "jurisdictions": [
+      "Indonesia"
+    ]
+  },
+  "ug (haftungsbeschränkt)": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "ug (haftungsbeschränkt) & co kg ag & co kg": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "uk": {
+    "type": "",
+    "jurisdictions": [
+      "Uzbekistan"
+    ]
+  },
+  "ulc": {
+    "type": "",
+    "jurisdictions": [
+      "Canada",
+      "Ireland"
+    ]
+  },
+  "ulc / uc": {
+    "type": "",
+    "jurisdictions": [
+      "Ireland"
+    ]
+  },
+  "ultd": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Hong Kong",
+      "Nigeria",
+      "Hong Kong, China",
+      "New Zealand",
+      "Pakistan"
+    ]
+  },
+  "undivided": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "unlimited": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Pakistan"
+    ]
+  },
+  "unlimited company": {
+    "type": "",
+    "jurisdictions": [
+      "Canada"
+    ]
+  },
+  "unltd": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Hong Kong",
+      "Hong Kong, China",
+      "New Zealand",
+      "Pakistan",
+      "Virgin Islands, British"
+    ]
+  },
+  "unp": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "up": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "uü": {
+    "type": "",
+    "jurisdictions": [
+      "Estonia"
+    ]
+  },
+  "vat": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Ukraine"
+    ]
+  },
+  "vba": {
+    "type": "",
+    "jurisdictions": [
+      "Aruba"
+    ]
+  },
+  "ver obch spol": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "verejnoprávinštitúcia": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "veå obch spol": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Czech Republic"
+    ]
+  },
+  "vi": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "vof": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Belgium",
+      "Netherlands",
+      "Aruba",
+      "Suriname"
+    ]
+  },
+  "vof so": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "vog": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "vos": {
+    "type": "General Partnership",
+    "jurisdictions": [
+      "Czech Republic",
+      "Slovakia"
+    ]
+  },
+  "vs": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "vvag": {
+    "type": "",
+    "jurisdictions": [
+      "Germany"
+    ]
+  },
+  "vve": {
+    "type": "",
+    "jurisdictions": [
+      "Netherlands"
+    ]
+  },
+  "vvzrl": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "vzw": {
+    "type": "Non-Profit",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "vzw pr": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "wiv": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "wivmsz": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "xk": {
+    "type": "Private Company",
+    "jurisdictions": [
+      "Mongolia",
+      "Uzbekistan"
+    ]
+  },
+  "xt": {
+    "type": "Sole Proprietorship",
+    "jurisdictions": [
+      "Uzbekistan"
+    ]
+  },
+  "xxk": {
+    "type": "",
+    "jurisdictions": [
+      "Mongolia"
+    ]
+  },
+  "yk": {
+    "type": "",
+    "jurisdictions": [
+      "Japan"
+    ]
+  },
+  "yoaj": {
+    "type": "Joint Stock / Unlimited",
+    "jurisdictions": [
+      "Uzbekistan"
+    ]
+  },
+  "zahraničosoba,fyzická": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "zahraničosoba,právnická": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "zahrkul,infstrediská": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "zao": {
+    "type": "",
+    "jurisdictions": [
+      "Russia"
+    ]
+  },
+  "zastuporginých štátov": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "zastúpzahrprávosoby": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "zat": {
+    "type": "Limited Liability Company",
+    "jurisdictions": [
+      "Ukraine",
+      "Belarus"
+    ]
+  },
+  "zaо": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "zbo": {
+    "type": "",
+    "jurisdictions": [
+      "Slovenia"
+    ]
+  },
+  "združmedzinárobchodu": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "zoo": {
+    "type": "",
+    "jurisdictions": [
+      "Slovenia"
+    ]
+  },
+  "zrg ag": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "zrg ekg": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "zrg kgaa": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "zrg lg": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "zrg ohg": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "zrt": {
+    "type": "Limited",
+    "jurisdictions": [
+      "Hungary"
+    ]
+  },
+  "zub": {
+    "type": "",
+    "jurisdictions": [
+      "Lithuania"
+    ]
+  },
+  "zvggbh": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "zvggugch": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "zvgpgbh": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "zweig hr": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "záujm združ právosôb": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "záujmová orgdružstiev": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "záujmové združfyzosôb": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "ö-rag": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "öe": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "öff unt bezirk": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "öff unt bund": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "öff unt gemeinde": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "öff unt kanton": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "öff unt körp": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "öff-rechtl körp": {
+    "type": "",
+    "jurisdictions": [
+      "Switzerland"
+    ]
+  },
+  "öfrgmbh": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "örgen": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "örgmbh": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "örvohgza": {
+    "type": "",
+    "jurisdictions": [
+      "Belgium"
+    ]
+  },
+  "účelová org jedn čsd": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "účelová zahr-obchorg": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "špecorgjednotka čsd": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "štáthosporgriadokr": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "živ a shr roľník": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "živ a shr roľník v or": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "živa slpovolanie": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "živa slpovolanie v or": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "živnostník": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "živnostník v or": {
+    "type": "",
+    "jurisdictions": [
+      "Slovakia"
+    ]
+  },
+  "аат": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "ад": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria",
+      "Serbia"
+    ]
+  },
+  "адсиц": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "дззд": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "доо": {
+    "type": "",
+    "jurisdictions": [
+      "Serbia"
+    ]
+  },
+  "дп": {
+    "type": "",
+    "jurisdictions": [
+      "Serbia"
+    ]
+  },
+  "еад": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "ед": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "екд": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "еоии": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "еоод": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "ет": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "зао": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "зат": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "кд": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria",
+      "Serbia"
+    ]
+  },
+  "кда": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "оао": {
+    "type": "",
+    "jurisdictions": [
+      "Russia",
+      "Belarus"
+    ]
+  },
+  "од": {
+    "type": "",
+    "jurisdictions": [
+      "Serbia"
+    ]
+  },
+  "одо": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "оод": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "ооо": {
+    "type": "",
+    "jurisdictions": [
+      "Russia",
+      "Belarus"
+    ]
+  },
+  "пао": {
+    "type": "",
+    "jurisdictions": [
+      "Russia"
+    ]
+  },
+  "пр": {
+    "type": "",
+    "jurisdictions": [
+      "Serbia"
+    ]
+  },
+  "с-ие": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "сд": {
+    "type": "",
+    "jurisdictions": [
+      "Bulgaria"
+    ]
+  },
+  "тda": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "таа": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "тда": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "уп": {
+    "type": "",
+    "jurisdictions": [
+      "Belarus"
+    ]
+  },
+  "јп": {
+    "type": "",
+    "jurisdictions": [
+      "Serbia"
+    ]
+  },
+  "توصية بسيطة": {
+    "type": "",
+    "jurisdictions": [
+      "Jordan"
+    ]
+  },
+  "ذمم": {
+    "type": "",
+    "jurisdictions": [
+      "Jordan"
+    ]
+  },
+  "شمخ": {
+    "type": "",
+    "jurisdictions": [
+      "Jordan"
+    ]
+  },
+  "شمع": {
+    "type": "",
+    "jurisdictions": [
+      "Jordan"
+    ]
+  },
+  "لا تهدف لتحقيق الربح": {
+    "type": "",
+    "jurisdictions": [
+      "Jordan"
+    ]
+  },
+  "有限公司": {
+    "type": "",
+    "jurisdictions": [
+      "Hong Kong, China"
+    ]
+  },
+  "無限公司": {
+    "type": "",
+    "jurisdictions": [
+      "Hong Kong, China"
+    ]
+  }
+}

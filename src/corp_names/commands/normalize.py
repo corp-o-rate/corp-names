@@ -11,7 +11,7 @@ from corp_names.normalizer import normalize_name
 @click.option(
     "--level",
     type=click.Choice(["common", "international", "all"]),
-    default="all",
+    default="common",
     help="Nickname resolution level (default: all)",
 )
 def normalize(name: str, as_json: bool, level: str) -> None:

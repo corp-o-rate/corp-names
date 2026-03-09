@@ -66,6 +66,10 @@ def test_sir_title():
 
 def test_unicode_normalization():
     result = normalize_name("José García")
+    assert result.normalized == "jose garcia"
+    assert result.nickname_resolved is False
+
+    result = normalize_name("José García", level="international")
     assert result.normalized == "joseph garcia"
     assert result.nickname_resolved is True
 
