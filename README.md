@@ -8,6 +8,12 @@ Name normalization library for people and companies. Strips titles, suffixes, mi
 pip install corp-names
 ```
 
+or with [uv](https://docs.astral.sh/uv/):
+
+```bash
+uv add corp-names
+```
+
 ## Usage
 
 ```python
