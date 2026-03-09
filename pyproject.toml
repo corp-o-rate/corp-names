@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "corp-names"
-version = "0.3.2"
+version = "0.3.3"
 description = "Person and company name normalization: strip titles, suffixes, legal forms, resolve nicknames to canonical forms"
 readme = "README.md"
 license = "MIT"
